@@ -58,6 +58,16 @@ Soft Skills
 
 A Flutter-based mobile application designed to support safer navigation and emergency assistance.
 
+🔗 Project Repository: https://github.com/saniya-korra23/safepath-ai
+
+📸 Project Screenshots: Available in the repository's Screenshots folder.
+
+📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saniya-korra23&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saniya-korra23&layout=compact&theme=tokyonight)
+
 Key Features:
 
 - 🗺️ Safe route navigation.
