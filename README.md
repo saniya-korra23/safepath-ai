@@ -1,63 +1,87 @@
-Hi 👋, I'm Korra Saniya
+👋Hi, I'm Korra Saniya
 
-Software Engineering Student | Flutter Developer
+💻 Software Engineering Student | Flutter Developer | Aspiring Software Engineer
 
-🚀 Passionate about Mobile App Development and AI-powered solutions.
+🚀 Passionate about building innovative software solutions, mobile applications and AI-powered technologies.
 
-About Me
+👩‍💻 About Me
 
-- 🎓 B.Tech CSE Student
-- 💻 Flutter Developer
-- 🌱 Learning Advanced Flutter & AI Integration
-- 🗺️ Interested in Geolocation and Navigation Applications
-- 📚 Continuously improving my software development skills
+- 🎓 B.Tech Computer Science and Engineering Student.
+- 💻 Interested in Software Engineering and Full-Stack Development.
+- 📱 Experienced in Flutter and Dart for mobile application development.
+- 🌐 Exploring Web Development and Backend Technologies.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🗺️ Passionate about location-based applications and navigation systems.
+- 🌱 Always learning, building and improving my technical skills.
 
-Skills
+🛠️ Technical Skills
 
 Programming Languages
 
-- Dart
-- Java
-- Python
+- C, Python, Java, JavaScript, TypeScript
 
-Mobile Development
+Web & Backend Development
 
-- Flutter
-- Android Development
+- HTML, CSS, React.js, Node.js
+- REST APIs, GraphQL
+
+Mobile Application Development
+
+- Flutter, Dart
+
+Databases
+
+- SQL, DBMS, PostgreSQL, Supabase
+
+Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
+- Operating Systems
+- Computer Networks
 
 Tools & Technologies
 
-- Git
-- GitHub
-- OpenStreetMap
-- Photon API
-- REST APIs
+- Git, GitHub, VS Code, Docker, MS Excel
 
-Featured Project
+Soft Skills
 
-SafePath AI 🛡️
+- Problem Solving
+- Communication
+- Teamwork
+- Time Management
+- Adaptability
 
-AI-powered women safety navigation application built using Flutter.
+🚀 Featured Project
 
-Features
+🛡️ SafePath AI – Smart Safety & Emergency Navigation Application
 
-- Safe route navigation
-- Emergency SOS support
-- Live location tracking
-- OpenStreetMap integration
-- Place search functionality
+A Flutter-based mobile application designed to support safer navigation and emergency assistance.
 
-Current Focus
+Key Features:
 
-- Flutter Development
-- Mobile Application Design
-- AI-based Applications
-- Open Source Contributions
+- 🗺️ Safe route navigation.
+- 🚨 Emergency SOS functionality.
+- 📍 Live location tracking.
+- 🔔 Safe-zone monitoring and alerts.
+- 🔎 Place search functionality.
+- 📲 Emergency location sharing.
+- 🌍 OpenStreetMap integration.
 
-Connect With Me
+Technologies Used:
+Flutter | Dart | OpenStreetMap | Photon API | Geolocator | REST APIs
 
-- GitHub: https://github.com/saniya-korra23
+🎯 Current Focus
 
----
+- Advanced Flutter Development.
+- Full-Stack Web Development.
+- AI-powered Applications.
+- Mobile Application Design.
+- Data Structures & Algorithms.
+- Building real-world software projects.
 
-⭐ Always learning, building, and improving.
+🤝 Connect With Me
+
+- 💻 GitHub: "saniya-korra23" (https://github.com/saniya-korra23)
+- 🌐 Portfolio: "My Portfolio" (https://saniyakorra23.wixsite.com/creative-showcase)
+
