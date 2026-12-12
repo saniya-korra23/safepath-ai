@@ -67,4 +67,4 @@ B.Tech Computer Science and Engineering
 
 GitHub: https://github.com/saniya-korra23
 
-Portfolio: https://saniyakorra23.wixsite.com/creative-showcase
+Portfolio:https://saniyakorra-portfolio.lovable.app
